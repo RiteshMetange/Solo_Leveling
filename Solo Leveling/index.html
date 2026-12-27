@@ -1,0 +1,43 @@
+﻿<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Solo Leveling System — Operation Placement 2027</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+    <div class="scan"></div>
+    <header><a class="brand" href="#dashboard"><span class="sigil">S</span><span>THE SYSTEM<small>OPERATION PLACEMENT
+                    2027</small></span></a>
+        <div class="head-right"><span id="clock"></span><button id="soundBtn" class="icon-btn" title="Play music"
+                aria-label="Play music">♫</button><button id="menuBtn" class="icon-btn">☰</button></div>
+    </header>
+    <aside id="sidebar">
+        <div class="side-label">PLAYER MENU</div>
+        <nav id="nav"><a class="active" href="#dashboard">◈ <span>Player Status</span></a><a href="#quests">▣
+                <span>Daily Quests</span></a><a href="#skills">✧ <span>Skill Tree</span></a><a href="#dungeons">⌘
+                <span>Dungeons</span></a><a href="#bosses">⚔ <span>Boss Battles</span></a><a href="#projects">▤
+                <span>Artifact Inventory</span></a><a href="#completed">✓ <span>Completed</span></a><a
+                href="#analytics">◷ <span>Analytics & History</span></a><a href="#roadmap">⌖ <span>Main
+                    Quest</span></a><a href="#settings">⚙ <span>System Settings</span></a></nav>
+        <div class="side-bottom"><span class="pulse"></span> SYSTEM ONLINE <small>LOCAL SAVE ACTIVE</small></div>
+    </aside>
+    <main>
+        <div id="app"></div>
+    </main>
+    <div id="toast" role="status"></div>
+    <div id="modal" class="modal hidden"></div>
+    <script src="js/storage.js"></script>
+    <script src="js/progression.js"></script>
+    <script src="js/quests.js"></script>
+    <script src="js/skills.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/analytics.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
