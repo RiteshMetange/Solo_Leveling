@@ -1,0 +1,57 @@
+﻿:root {
+    --accent-rgb: 72 202 255;
+}
+
+.scan {
+    display: none; /* only shown when motion is allowed */
+}
+
+.rank {
+    position: relative;
+    box-shadow: 0 0 10px rgb(var(--accent-rgb) / .2);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .panel,
+    .hero {
+        animation: appear .35s ease-out backwards;
+    }
+
+    .rank::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        box-shadow: 0 0 24px rgb(var(--accent-rgb) / .4);
+        opacity: 0;
+        pointer-events: none;
+        animation: glow 3s ease-in-out infinite;
+    }
+
+    .scan {
+        display: block;
+        position: fixed;
+        inset: 0 0 auto;
+        height: 80px;
+        z-index: 4;
+        pointer-events: none;
+        background: linear-gradient(transparent, rgb(var(--accent-rgb) / .035), transparent);
+        animation: sweep 12s linear infinite;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+}
+
+@keyframes glow {
+    50% { opacity: 1; }
+}
+
+@keyframes sweep {
+    from { transform: translateY(-100%); }
+    to   { transform: translateY(100vh); }
+}
